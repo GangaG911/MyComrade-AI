@@ -1,0 +1,22 @@
+
+# Java / Spring Boot
+target/
+*.class
+*.log
+
+# Frontend
+node_modules/
+dist/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
