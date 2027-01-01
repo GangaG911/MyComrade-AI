@@ -19,7 +19,7 @@ function Journal({ userEmail, onBack }) {
         year: "numeric"
     });
 
-    const API_URL = "http://localhost:8081/api/journals";
+    const API_URL = "https://mycomrade-ai-1.onrender.com/api/journals";
 
     function formatDate(date) {
         if (!date) return "";

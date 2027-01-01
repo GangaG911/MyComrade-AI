@@ -42,7 +42,7 @@ function App() {
 
     try {
       const response = await fetch(
-          `http://localhost:8081/api/users/${endpoint}`,
+          `https://mycomrade-ai-1.onrender.com/api/users/${endpoint}`,
           {
             method: "POST",
             headers: {

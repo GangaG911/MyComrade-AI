@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 
-const API = "http://localhost:8081/api/chat";
+const API = "https://mycomrade-ai-1.onrender.com/api/chat";
 
 function Chat({ userName = "Friend", userEmail, onBack }) {
     const [message, setMessage] = useState("");
